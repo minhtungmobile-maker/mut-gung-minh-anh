@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mứt Gừng Minh Anh | Đặc Sản Cao Cấp</title>
+
+<meta name="description" content="Mứt Gừng Minh Anh cao cấp chuẩn OCOP. Ngọt dịu tự nhiên. Giao toàn quốc. Hoàn tiền 100%.">
+<link rel="canonical" href="https://yourdomain.com/">
+
+<!-- Preload Hero -->
+<link rel="preload" as="image" href="assets/hero.webp">
+
+<!-- Inline Critical CSS -->
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;color:#222}
+.hero{background:url('assets/hero.webp') center/cover no-repeat;padding:120px 20px;text-align:center;color:#fff}
+.btn{display:inline-block;padding:14px 28px;background:#c79a2b;color:#fff;text-decoration:none;border-radius:6px;font-weight:bold}
+.container{max-width:1100px;margin:auto;padding:40px 20px;text-align:center}
+</style>
+
+<link rel="stylesheet" href="css/style.css">
+
+<!-- Schema -->
+<script type="application/ld+json" id="schemaData"></script>
+
+</head>
+<body>
+
+<header class="hero">
+  <h1 id="productName"></h1>
+  <p id="productTagline"></p>
+  <a href="#order" class="btn">ĐẶT HÀNG NGAY</a>
+</header>
+
+<section class="container">
+  <h2>Tinh Hoa Đặc Sản</h2>
+  <p id="productDescription"></p>
+  <img id="productImage" loading="lazy" width="300" alt="">
+</section>
+
+<section class="benefits">
+  <div class="container">
+    <h2>Lợi Ích</h2>
+    <ul id="benefitsList"></ul>
+  </div>
+</section>
+
+<section class="container pricing">
+  <h2>Giá Bán</h2>
+  <div class="price-box">
+    <p class="price" id="productPrice"></p>
+    <a href="#order" class="btn">MUA NGAY</a>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="container">
+    <h2>Đặt Hàng</h2>
+    <form id="orderForm">
+      <input type="text" placeholder="Họ và tên" required>
+      <input type="tel" placeholder="Số điện thoại" required>
+      <input type="text" placeholder="Địa chỉ nhận hàng" required>
+      <button type="submit" class="btn">XÁC NHẬN ĐẶT HÀNG</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Minh Anh Foods</p>
+  </div>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
