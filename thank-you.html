@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt Hàng Thành Công | Mứt Gừng Minh Anh</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Be Vietnam Pro', sans-serif; text-align: center; padding: 50px 20px; background: #f9f9f9; margin: 0; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+        .success-icon { font-size: 60px; color: #27AE60; margin-bottom: 20px; }
+        h1 { color: #333; margin-bottom: 20px; }
+        .order-id { background: #f0f0f0; padding: 15px; border-radius: 8px; font-weight: bold; margin: 20px 0; }
+        .btn { display: inline-block; background: #D35400; color: white; padding: 15px 30px; text-decoration: none; border-radius: 50px; font-weight: bold; margin: 10px; }
+        .upsell { background: #fff8e1; padding: 25px; border-radius: 8px; margin-top: 30px; border: 2px dashed #D35400; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="success-icon">✅</div>
+        <h1>ĐẶT HÀNG THÀNH CÔNG!</h1>
+        <p>Cảm ơn bạn đã tin tưởng Mứt Gừng Minh Anh.</p>
+        <div class="order-id">Mã đơn hàng: #MA<span id="order-number"></span></div>
+        <p>Chúng tôi sẽ gọi xác nhận trong vòng <strong>15 phút</strong>.</p>
+        <p style="font-size: 14px; color: #666;">Thông tin chi tiết đã được gửi về Email/Zalo của bạn.</p>
+        
+        <div class="upsell">
+            <h3>🔥 ƯU ĐÃI ĐẶC BIỆT DÀNH RIÊNG CHO BẠN</h3>
+            <p>Mua thêm 1 hộp nữa ngay bây giờ để được <strong>GIẢM 30%</strong></p>
+            <p style="font-size: 24px; font-weight: bold; color: #D35400;">Chỉ còn 99.000đ</p>
+            <a href="/index.html#dat-hang" class="btn">THÊM VÀO ĐƠN NGAY</a>
+        </div>
+        
+        <div style="margin-top: 30px;">
+            <a href="/index.html" class="btn" style="background: #333;">Về Trang Chủ</a>
+            <a href="https://zalo.me/0900000000" class="btn" style="background: #0068FF;">Chat Zalo</a>
+        </div>
+    </div>
+    <script>
+        document.getElementById('order-number').innerText = Date.now().toString().slice(-6);
+        if(typeof trackPurchase === 'function') { trackPurchase('MA' + Date.now(), 369000); }
+    </script>
+</body>
+</html>
+Đã gửi
+Viết cho
